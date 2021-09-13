@@ -1,1 +1,1 @@
-Welcome to the FoodScanner1 wiki!
+This is the food scanner wiki page. 
